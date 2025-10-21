@@ -1,0 +1,11 @@
+# Jira credentials
+.env.jira
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated reports
+out/
